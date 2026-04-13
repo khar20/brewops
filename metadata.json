@@ -1,0 +1,5 @@
+{
+  "name": "BrewOps",
+  "description": "A command-driven system simulation where you manage a coffee datacenter using the HTCPCP protocol. Handle orders, construct requests, and upgrade your infrastructure.",
+  "requestFramePermissions": []
+}
